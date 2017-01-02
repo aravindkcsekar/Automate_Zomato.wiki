@@ -1,3 +1,4 @@
+<code>
 Jan 2nd : Actions
 
 package PageObjects
@@ -30,3 +31,4 @@ class Dummy extends PAGE_Base{
         Thread.sleep(4000)
     }
 }
+</code>
