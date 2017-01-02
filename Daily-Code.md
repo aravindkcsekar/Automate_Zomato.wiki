@@ -11,9 +11,6 @@ import org.openqa.selenium.interactions.Actions
 
 import java.util.concurrent.TimeUnit
 
-/**
- * Created by asapu on 12/17/2016.
- */
 class Dummy extends PAGE_Base{
     @Test
     public void test() {
